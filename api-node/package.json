@@ -1,0 +1,12 @@
+{
+  "name": "soap-mock",
+  "version": "1.0.0",
+  "description": "Mock SOAP server for ACME order delivery",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

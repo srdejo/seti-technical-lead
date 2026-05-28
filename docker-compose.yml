@@ -1,0 +1,15 @@
+services:
+
+  soap-mock:
+    build: ./api-node
+    container_name: soap-mock
+
+  api-bridge:
+    build: ./api-spring
+    container_name: api-bridge
+    ports:
+      - "8080:8080"
+    environment:
+      - SOAP_ENDPOINT_URL=http://soap-mock:3000/ws
+    depends_on:
+      - soap-mock
